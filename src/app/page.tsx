@@ -19,10 +19,10 @@ export default function AccessPage() {
           <CardHeader className="text-center p-6 sm:p-8">
             <div className="flex justify-center items-center gap-3">
               <CheckCircle className="h-8 w-8 text-primary" />
-              <CardTitle className="text-3xl font-headline tracking-tight">Access Granted</CardTitle>
+              <CardTitle className="text-3xl font-headline tracking-tight">Доступ предоставлен</CardTitle>
             </div>
             <p className="text-muted-foreground pt-2">
-              Thank you for your purchase! You can now access your content.
+              Вам теперь доступен курс. Выберите наиболее удобный для вас способ его получения из предложенных ниже.
             </p>
           </CardHeader>
           <CardContent className="space-y-6 p-6 sm:p-8 pt-0">
@@ -50,9 +50,9 @@ export default function AccessPage() {
                 <div className="flex items-start gap-4 p-4 bg-muted/30 rounded-lg border border-border/50">
                   <AlertTriangle className="h-6 w-6 text-destructive mt-0.5 shrink-0" />
                   <div>
-                    <h3 className="font-semibold text-foreground">Security Warning</h3>
+                    <h3 className="font-semibold text-foreground">Предупреждение о безопасности</h3>
                     <p className="text-sm text-muted-foreground">
-                      Please do not share this link. Access is for personal use only and sharing may result in your access being revoked without a refund.
+                      Пожалуйста, не делитесь этой ссылкой. Доступ предназначен только для личного использования. Передача ссылки другим лицам может привести к аннулированию вашего доступа без возмещения средств.
                     </p>
                   </div>
                 </div>
@@ -60,9 +60,9 @@ export default function AccessPage() {
                 <div className="flex items-start gap-4 p-4 bg-muted/30 rounded-lg border border-border/50">
                   <Copy className="h-6 w-6 text-accent mt-0.5 shrink-0" />
                   <div>
-                    <h3 className="font-semibold text-foreground">Save Your Link</h3>
+                    <h3 className="font-semibold text-foreground">Сохраните вашу ссылку</h3>
                     <p className="text-sm text-muted-foreground">
-                      We recommend you copy and save this unique access link in a safe place, like a password manager or a secure note.
+                      Рекомендуем скопировать и сохранить эту уникальную ссылку доступа в надежном месте, например, в менеджере паролей или защищенных заметках.
                     </p>
                   </div>
                 </div>
@@ -73,20 +73,20 @@ export default function AccessPage() {
       
       <footer className="w-full py-6 px-4 md:px-6 border-t border-border/50">
         <div className="container mx-auto flex flex-col md:flex-row justify-between items-center gap-4">
-            <p className="text-sm text-muted-foreground">&copy; {new Date().getFullYear()} Access Granted. All rights reserved.</p>
+            <p className="text-sm text-muted-foreground">&copy; {new Date().getFullYear()} Доступ предоставлен. Все права защищены.</p>
             <div className="flex items-center gap-2">
                 <Button variant="ghost" size="icon" asChild>
-                  <a href="mailto:support@example.com" aria-label="Email support">
+                  <a href="mailto:support@example.com" aria-label="Написать в поддержку">
                       <Mail className="h-5 w-5 text-muted-foreground group-hover:text-foreground" />
                   </a>
                 </Button>
                 <Button variant="ghost" size="icon" asChild>
-                  <a href="#" target="_blank" rel="noopener noreferrer" aria-label="Instagram profile">
+                  <a href="#" target="_blank" rel="noopener noreferrer" aria-label="Профиль в Instagram">
                       <Instagram className="h-5 w-5 text-muted-foreground group-hover:text-foreground" />
                   </a>
                 </Button>
                 <Button variant="ghost" size="icon" asChild>
-                  <a href="#" aria-label="Privacy policy">
+                  <a href="#" aria-label="Политика конфиденциальности">
                       <Lock className="h-5 w-5 text-muted-foreground group-hover:text-foreground" />
                   </a>
                 </Button>
