@@ -22,7 +22,7 @@ export default function AccessPage() {
               <CardTitle className="text-3xl font-headline tracking-tight">Доступ предоставлен</CardTitle>
             </div>
             <p className="text-muted-foreground pt-2">
-              Вам теперь доступен курс. Выберите наиболее удобный для вас способ его получения из предложенных ниже.
+              Вам открыт доступ к материалам курса. Выберите удобную платформу для обучения:
             </p>
           </CardHeader>
           <CardContent className="space-y-6 p-6 sm:p-8 pt-0">
@@ -62,7 +62,7 @@ export default function AccessPage() {
                   <div>
                     <h3 className="font-semibold text-foreground">Сохраните вашу ссылку</h3>
                     <p className="text-sm text-muted-foreground">
-                      Рекомендуем скопировать и сохранить эту уникальную ссылку доступа, чтобы не потерять курс и вернуться к нему в любой момент.
+                      Рекомендуем скопировать и сохранить эту уникальную ссылку доступа в закладки или заметки. Она — ваш постоянный ключ к материалам курса.
                     </p>
                   </div>
                 </div>
@@ -76,17 +76,17 @@ export default function AccessPage() {
             <p className="text-sm text-muted-foreground">&copy; {new Date().getFullYear()} Доступ предоставлен. Все права защищены.</p>
             <div className="flex items-center gap-2">
                 <Button variant="ghost" size="icon" asChild>
-                  <a href="mailto:support@example.com" aria-label="Написать в поддержку">
+                  <a href="mailto:uvarovn771@gmail.com" aria-label="Написать в поддержку">
                       <Mail className="h-5 w-5 text-muted-foreground group-hover:text-foreground" />
                   </a>
                 </Button>
                 <Button variant="ghost" size="icon" asChild>
-                  <a href="#" target="_blank" rel="noopener noreferrer" aria-label="Профиль в Instagram">
+                  <a href="https://www.instagram.com/defektologuvarova?igsh=NnJzaTd2OWdxNXdv" target="_blank" rel="noopener noreferrer" aria-label="Профиль в Instagram">
                       <Instagram className="h-5 w-5 text-muted-foreground group-hover:text-foreground" />
                   </a>
                 </Button>
                 <Button variant="ghost" size="icon" asChild>
-                  <a href="#" aria-label="Политика конфиденциальности">
+                  <a href="https://sites.google.com/view/kursstanovlenierechi/" target="_blank" rel="noopener noreferrer" aria-label="Политика конфиденциальности">
                       <Lock className="h-5 w-5 text-muted-foreground group-hover:text-foreground" />
                   </a>
                 </Button>
