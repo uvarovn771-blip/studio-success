@@ -28,17 +28,17 @@ export default function AccessPage() {
           <CardContent className="space-y-6 p-6 sm:p-8 pt-0">
             <div className="grid grid-cols-1 md:grid-cols-3 gap-4">
               <Button asChild className="w-full transition-transform hover:scale-105" size="lg" variant="outline">
-                <a href="#" target="_blank" rel="noopener noreferrer">
+                <a href="https://t.me/+A4gpebnr9L5lYjQ6" target="_blank" rel="noopener noreferrer">
                   <Send className="mr-2 h-5 w-5" /> Telegram
                 </a>
               </Button>
               <Button asChild className="w-full transition-transform hover:scale-105" size="lg" variant="outline">
-                <a href="#" target="_blank" rel="noopener noreferrer">
+                <a href="https://drive.google.com/drive/folders/1V_MkIJIShm_85Ep4bHfqUbESfgkGaXR8?usp=sharing" target="_blank" rel="noopener noreferrer">
                   <GoogleDriveIcon /> Google Drive
                 </a>
               </Button>
               <Button asChild className="w-full transition-transform hover:scale-105" size="lg" variant="outline">
-                <a href="#" target="_blank" rel="noopener noreferrer">
+                <a href="https://disk.yandex.by/d/6iyl5QBDXLqKDw" target="_blank" rel="noopener noreferrer">
                   <YandexDiskIcon className="mr-2 h-5 w-5" /> Yandex Disk
                 </a>
               </Button>
