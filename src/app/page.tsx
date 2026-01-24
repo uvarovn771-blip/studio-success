@@ -1,3 +1,98 @@
-export default function Home() {
-  return <></>;
+import { CheckCircle, AlertTriangle, Copy, Send, Mail, Instagram, Lock } from "lucide-react";
+import { Button } from "@/components/ui/button";
+import { Card, CardContent, CardHeader, CardTitle } from "@/components/ui/card";
+import { Separator } from "@/components/ui/separator";
+import YandexDiskIcon from "@/components/icons/yandex-disk-icon";
+
+const GoogleDriveIcon = () => (
+    <svg role="img" viewBox="0 0 24 24" xmlns="http://www.w3.org/2000/svg" className="mr-2 h-5 w-5">
+        <title>Google Drive</title>
+        <path fill="currentColor" d="M16.35 17.55 12 24l-4.35-6.45-7.65.15L7.65 0h8.7l7.65 17.7-7.65-.15zM8.88 2.25 4.05 15.3l5.85.15L14.73 2.4l-5.85-.15z"/>
+    </svg>
+);
+
+export default function AccessPage() {
+  return (
+    <div className="flex flex-col min-h-dvh bg-background">
+      <main className="flex-grow flex items-center justify-center p-4 sm:p-6">
+        <Card className="w-full max-w-2xl shadow-2xl bg-card border-border/50">
+          <CardHeader className="text-center p-6 sm:p-8">
+            <div className="flex justify-center items-center gap-3">
+              <CheckCircle className="h-8 w-8 text-primary" />
+              <CardTitle className="text-3xl font-headline tracking-tight">Access Granted</CardTitle>
+            </div>
+            <p className="text-muted-foreground pt-2">
+              Thank you for your purchase! You can now access your content.
+            </p>
+          </CardHeader>
+          <CardContent className="space-y-6 p-6 sm:p-8 pt-0">
+            <div className="grid grid-cols-1 md:grid-cols-3 gap-4">
+              <Button asChild className="w-full transition-transform hover:scale-105" size="lg" variant="outline">
+                <a href="#" target="_blank" rel="noopener noreferrer">
+                  <Send className="mr-2 h-5 w-5" /> Telegram
+                </a>
+              </Button>
+              <Button asChild className="w-full transition-transform hover:scale-105" size="lg" variant="outline">
+                <a href="#" target="_blank" rel="noopener noreferrer">
+                  <GoogleDriveIcon /> Google Drive
+                </a>
+              </Button>
+              <Button asChild className="w-full transition-transform hover:scale-105" size="lg" variant="outline">
+                <a href="#" target="_blank" rel="noopener noreferrer">
+                  <YandexDiskIcon className="mr-2 h-5 w-5" /> Yandex Disk
+                </a>
+              </Button>
+            </div>
+            
+            <Separator className="bg-border/50"/>
+
+            <div className="space-y-4">
+                <div className="flex items-start gap-4 p-4 bg-muted/30 rounded-lg border border-border/50">
+                  <AlertTriangle className="h-6 w-6 text-destructive mt-0.5 shrink-0" />
+                  <div>
+                    <h3 className="font-semibold text-foreground">Security Warning</h3>
+                    <p className="text-sm text-muted-foreground">
+                      Please do not share this link. Access is for personal use only and sharing may result in your access being revoked without a refund.
+                    </p>
+                  </div>
+                </div>
+
+                <div className="flex items-start gap-4 p-4 bg-muted/30 rounded-lg border border-border/50">
+                  <Copy className="h-6 w-6 text-accent mt-0.5 shrink-0" />
+                  <div>
+                    <h3 className="font-semibold text-foreground">Save Your Link</h3>
+                    <p className="text-sm text-muted-foreground">
+                      We recommend you copy and save this unique access link in a safe place, like a password manager or a secure note.
+                    </p>
+                  </div>
+                </div>
+            </div>
+          </CardContent>
+        </Card>
+      </main>
+      
+      <footer className="w-full py-6 px-4 md:px-6 border-t border-border/50">
+        <div className="container mx-auto flex flex-col md:flex-row justify-between items-center gap-4">
+            <p className="text-sm text-muted-foreground">&copy; {new Date().getFullYear()} Access Granted. All rights reserved.</p>
+            <div className="flex items-center gap-2">
+                <Button variant="ghost" size="icon" asChild>
+                  <a href="mailto:support@example.com" aria-label="Email support">
+                      <Mail className="h-5 w-5 text-muted-foreground group-hover:text-foreground" />
+                  </a>
+                </Button>
+                <Button variant="ghost" size="icon" asChild>
+                  <a href="#" target="_blank" rel="noopener noreferrer" aria-label="Instagram profile">
+                      <Instagram className="h-5 w-5 text-muted-foreground group-hover:text-foreground" />
+                  </a>
+                </Button>
+                <Button variant="ghost" size="icon" asChild>
+                  <a href="#" aria-label="Privacy policy">
+                      <Lock className="h-5 w-5 text-muted-foreground group-hover:text-foreground" />
+                  </a>
+                </Button>
+            </div>
+        </div>
+      </footer>
+    </div>
+  );
 }
