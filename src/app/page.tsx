@@ -1,8 +1,11 @@
+'use client';
+
 import { CheckCircle, AlertTriangle, Copy, Send, Mail, Instagram, Lock } from "lucide-react";
 import { Button } from "@/components/ui/button";
 import { Card, CardContent, CardHeader, CardTitle } from "@/components/ui/card";
 import { Separator } from "@/components/ui/separator";
 import YandexDiskIcon from "@/components/icons/yandex-disk-icon";
+import { useToast } from "@/hooks/use-toast";
 
 const GoogleDriveIcon = () => (
     <svg role="img" viewBox="0 0 24 24" xmlns="http://www.w3.org/2000/svg" className="mr-2 h-5 w-5">
@@ -12,6 +15,30 @@ const GoogleDriveIcon = () => (
 );
 
 export default function AccessPage() {
+  const { toast } = useToast();
+  const linkToCopy = "https://uvarovn771-blip.github.io/studio-success/";
+
+  const handleCopyClick = () => {
+    navigator.clipboard.writeText(linkToCopy).then(() => {
+      toast({
+        description: (
+          <div className="flex items-center gap-2">
+            <CheckCircle className="h-5 w-5 text-green-500" />
+            <span className="font-semibold">Ссылка скопирована</span>
+          </div>
+        ),
+        duration: 2000,
+      });
+    }).catch(err => {
+      console.error("Failed to copy link: ", err);
+      toast({
+        variant: "destructive",
+        title: "Ошибка копирования",
+        description: "Не удалось скопировать ссылку в буфер обмена.",
+      });
+    });
+  };
+
   return (
     <div className="flex flex-col min-h-dvh bg-background">
       <main className="flex-grow flex items-center justify-center p-4 sm:p-6">
@@ -57,12 +84,20 @@ export default function AccessPage() {
                   </div>
                 </div>
 
-                <div className="flex items-start gap-4 p-4 bg-muted/30 rounded-lg border border-border/50">
+                <div 
+                  className="flex items-start gap-4 p-4 bg-muted/30 rounded-lg border border-border/50 cursor-pointer transition-colors hover:bg-muted/40"
+                  onClick={handleCopyClick}
+                  role="button"
+                  tabIndex={0}
+                  onKeyDown={(e) => (e.key === 'Enter' || e.key === ' ') && handleCopyClick()}
+                >
                   <Copy className="h-6 w-6 text-accent mt-0.5 shrink-0" />
                   <div>
                     <h3 className="font-semibold text-foreground">Сохраните вашу ссылку</h3>
                     <p className="text-sm text-muted-foreground">
                       Рекомендуем скопировать и сохранить эту уникальную ссылку доступа в закладки или заметки. Она — ваш постоянный ключ к материалам курса.
+                      <br />
+                      <span className="font-mono text-accent/80 break-all">{linkToCopy}</span>
                     </p>
                   </div>
                 </div>
