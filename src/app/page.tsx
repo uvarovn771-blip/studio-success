@@ -1,6 +1,17 @@
 'use client';
 
-import { CheckCircle, AlertTriangle, Copy, Send, Mail, Instagram, Lock, PlayCircle } from "lucide-react";
+import {
+  CheckCircle,
+  AlertTriangle,
+  Copy,
+  Send,
+  Mail,
+  Instagram,
+  Lock,
+  PlayCircle,
+  Smartphone,
+  ExternalLink,
+} from "lucide-react";
 import { Button } from "@/components/ui/button";
 import { Card, CardContent, CardHeader, CardTitle } from "@/components/ui/card";
 import { Separator } from "@/components/ui/separator";
@@ -22,6 +33,8 @@ const COURSE_LESSONS: LessonItem[] = [
     url: "https://www.youtube.com/embed/ut5SXtXNnr4",
   },
 ];
+
+const SOUNDS_APP_URL = "https://nikita318-creator.github.io/sounds_app_demo/";
 
 const GoogleDriveIcon = () => (
   <svg role="img" viewBox="0 0 24 24" xmlns="http://www.w3.org/2000/svg" className="mr-2 h-5 w-5">
@@ -101,6 +114,25 @@ export default function AccessPage() {
             <Separator className="bg-border/50" />
 
             <div className="space-y-4">
+              <div className="flex items-start gap-4 p-4 bg-muted/30 rounded-lg border border-border/50">
+                <Smartphone className="h-6 w-6 text-primary mt-0.5 shrink-0" />
+                <div className="space-y-2">
+                  <h3 className="font-semibold text-foreground">Два удобных формата занятий</h3>
+                  <p className="text-sm text-muted-foreground">
+                    Занимайтесь так, как комфортнее вам и ребёнку. В курсе показана классическая методика с подручными материалами — понадобятся только альбомный лист А4 и карандаши. Кроме того, вы можете подключить мобильное приложение: в нём ребёнок сможет в игровой форме самостоятельно тренировать звуки. Выбирайте любой формат или совмещайте оба — ссылку на приложение оставляю здесь:
+                  </p>
+                  <a
+                    href={SOUNDS_APP_URL}
+                    target="_blank"
+                    rel="noopener noreferrer"
+                    className="inline-flex items-center gap-1.5 text-sm font-mono text-accent hover:underline break-all"
+                  >
+                    <span>{SOUNDS_APP_URL}</span>
+                    <ExternalLink className="h-4 w-4 shrink-0" />
+                  </a>
+                </div>
+              </div>
+
               <div className="flex items-start gap-4 p-4 bg-muted/30 rounded-lg border border-border/50">
                 <AlertTriangle className="h-6 w-6 text-destructive mt-0.5 shrink-0" />
                 <div>
