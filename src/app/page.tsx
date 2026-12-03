@@ -74,31 +74,31 @@ const COURSE_LESSONS: LessonItem[] = [
   },
   {
     title: "Урок 12",
-    url: "https://www.youtube.com/embed/oWs6MpboPFQ",
+    url: "https://www.youtube.com/embed/csARI09sjBo",
   },
   {
     title: "Урок 13",
-    url: "https://www.youtube.com/embed/oWs6MpboPFQ",
+    url: "https://www.youtube.com/embed/K_xkmW7e6ZQ",
   },
   {
     title: "Урок 14",
-    url: "https://www.youtube.com/embed/oWs6MpboPFQ",
+    url: "https://www.youtube.com/embed/5phkVRmQ-WU",
   },
   {
     title: "Урок 15",
-    url: "https://www.youtube.com/embed/oWs6MpboPFQ",
+    url: "https://www.youtube.com/embed/ma0nrrkUOnM",
   },
   {
     title: "Урок 16",
-    url: "https://www.youtube.com/embed/oWs6MpboPFQ",
+    url: "https://www.youtube.com/embed/-XDNhb5GiNE",
   },
   {
     title: "Урок 17",
-    url: "https://www.youtube.com/embed/oWs6MpboPFQ",
+    url: "https://www.youtube.com/embed/2TuwtQ7gy_k",
   },
   {
     title: "Урок 18",
-    url: "https://www.youtube.com/embed/oWs6MpboPFQ",
+    url: "https://www.youtube.com/embed/f82ZVTn_aBE",
   },
 ];
 
