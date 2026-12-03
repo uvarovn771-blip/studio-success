@@ -32,6 +32,74 @@ const COURSE_LESSONS: LessonItem[] = [
     title: "Урок 1",
     url: "https://www.youtube.com/embed/ut5SXtXNnr4",
   },
+  {
+    title: "Урок 2",
+    url: "https://www.youtube.com/embed/2R4EFjyb6yY",
+  },
+  {
+    title: "Урок 3",
+    url: "https://www.youtube.com/embed/JAFTES9cWrI",
+  },
+  {
+    title: "Урок 4",
+    url: "https://www.youtube.com/embed/pyh4UqOkh58",
+  },
+  {
+    title: "Урок 5",
+    url: "https://www.youtube.com/embed/ImeVXpSyQN4",
+  },
+  {
+    title: "Урок 6",
+    url: "https://www.youtube.com/embed/PtrQjTEZtmA",
+  },
+  {
+    title: "Урок 7",
+    url: "https://www.youtube.com/embed/7jOdkcyk40E",
+  },
+  {
+    title: "Урок 8",
+    url: "https://www.youtube.com/embed/k6ue3WkzPgY",
+  },
+  {
+    title: "Урок 9",
+    url: "https://www.youtube.com/embed/xoRkj8_50bQ",
+  },
+  {
+    title: "Урок 10",
+    url: "https://www.youtube.com/embed/j52GHns5VQw",
+  },
+  {
+    title: "Урок 11",
+    url: "https://www.youtube.com/embed/oWs6MpboPFQ",
+  },
+  {
+    title: "Урок 12",
+    url: "https://www.youtube.com/embed/oWs6MpboPFQ",
+  },
+  {
+    title: "Урок 13",
+    url: "https://www.youtube.com/embed/oWs6MpboPFQ",
+  },
+  {
+    title: "Урок 14",
+    url: "https://www.youtube.com/embed/oWs6MpboPFQ",
+  },
+  {
+    title: "Урок 15",
+    url: "https://www.youtube.com/embed/oWs6MpboPFQ",
+  },
+  {
+    title: "Урок 16",
+    url: "https://www.youtube.com/embed/oWs6MpboPFQ",
+  },
+  {
+    title: "Урок 17",
+    url: "https://www.youtube.com/embed/oWs6MpboPFQ",
+  },
+  {
+    title: "Урок 18",
+    url: "https://www.youtube.com/embed/oWs6MpboPFQ",
+  },
 ];
 
 const SOUNDS_APP_URL = "https://nikita318-creator.github.io/sounds_app_demo/";
